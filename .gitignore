@@ -1,0 +1,13 @@
+# Angular
+node_modules/
+.angular/
+dist/
+.vscode/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Système
+.DS_Store
